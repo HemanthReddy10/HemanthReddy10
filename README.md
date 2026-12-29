@@ -8,12 +8,3 @@
 
 <p align="left">👋 Hi, I’m Hemanth Reddy Yaramala, You can call me Hemanth 😇<br>👀 I have done my Masters in Information Systems at Northeastern University ,Boston<br>💞️ I’m looking to collaborate on intresting SDLC projects<br> 📫 Please reach me on linkedin: https://www.linkedin.com/in/hemanth-reddy-yaramala-17a30a155</p>
 
-
-
-
-
-
-
-
-
-[![Github Readme Daily Quotes](https://readme-daily-quotes.vercel.app/api)](https://github.com/cheehwatang/github-readme-daily-quotes)
