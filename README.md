@@ -6,5 +6,15 @@
 
 
 
-<p align="left">👋 Hi, I’m Hemanth Reddy Yaramala, You can call me Hemanth 😇<br>👀 I have done my Masters in Information Systems at Northeastern University ,Boston<br>💞️ I’m looking to collaborate on intresting SDLC projects<br> 📫 Please reach me on linkedin: https://www.linkedin.com/in/hemanth-reddy-yaramala-17a30a155</p>
+👋 Hi, I'm **Hemanth Reddy Yaramala** — feel free to call me Hemanth!
+
+💻 Software Development Engineer in Test at **MiniMed (Medtronic)**.
+
+🎓 Master's in Information Systems (**Major: Computer Software Engineering**) from **Northeastern University, Boston**.
+
+🚀 Passionate about Software Engineering, Test Automation, Cloud Computing, and AI.
+
+🤝 Always open to collaborating on interesting software development projects.
+
+📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/hemanth-reddy-yaramala-17a30a155).
 
